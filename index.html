@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminar Technolab</title>
+    <link
+      rel="shortcut icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vb2YbJujf_b1glL5qB5vlZGtXdCpgKGGIA&s"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        background-color: rgb(233, 228, 228);
+      }
+      .spantag {
+        background-color: rgb(192, 187, 187);
+        color: purple;
+        margin-top: 10px;
+      }
+      h2 span {
+        color: purple;
+      }
+      .AllCourse {
+        color: purple;
+      }
+      .new {
+        z-index: 1;
+      }
+      .box,
+      .card {
+        width: 400px;
+        height: 500px;
+        margin-left: 20px;
+      }
+      .box img {
+        width: 100%;
+        height: 50%;
+      }
+      .box button {
+        z-index: 1;
+        left: 0px;
+        bottom: 201px;
+      }
+
+      .anchor {
+        text-align: center;
+        text-decoration: none;
+        margin-left: 120px;
+        margin-top: -20px;
+        font-weight: 600;
+      }
+      .card-title,
+      .card-text {
+        color: rgb(7, 7, 63);
+      }
+      .card .card-title:hover {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+      .card-body,
+      .anchor,
+      .rate {
+        color: rgb(7, 7, 63);
+      }
+      .purplrbtn {
+        background-color: hwb(300 8% 17%);
+        color: white;
+      }
+      .greenbtn {
+        background-color: hwb(133 10% 3%);
+        color: white;
+      }
+      .bluebtn {
+        background-color: rgb(8, 8, 237);
+        color: white;
+      }
+      .chatbox {
+        position: absolute;
+        font-size: 34px;
+
+        left: 25px;
+        top: -27px;
+        z-index: -2;
+      }
+      .newtag {
+        position: absolute;
+        top: -25px;
+        left: 30px;
+        color: aliceblue;
+      }
+      
+      
+    </style>
+  </head>
+  <body c>
+    <div class="container">
+      <span class="spantag ms-3 fw-1 p-1 border rounded"
+        >10+ Unique Online & Offline Courses</span
+      >
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"
+            ><h2>Our <span>Featured </span>Courses</h2></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-4 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="AllCourse position-relative"
+                    >All Courses
+
+                    <span class="newtag">New</span
+                    ><i class="chatbox fa-solid fa-message"></i
+                  ></span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-secondary" href="#">New One</a>
+              </li>
+
+              <li class="nav-item">
+                <a  class="nav-link disabled text-secondary" aria-disabled="true"
+                  >Recommended</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-secondary" href="#">Most Placed</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="row row-gap-5 column-gap-0 mt-5 p-4">
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/mearn.jpg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="purplrbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Recommended
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>7 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 6 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                MEA(R)N Stack Web <br />
+                Development Expert
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.98)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/mean-stack-training-kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/robotic.jpeg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="bluebtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              New One
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>9 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 5 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Robotics With AI and IoT Training
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.98)</span>
+              </div>
+              <p class="card-text fw-light mt-4 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/Robotics-AI-training-Kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/1704974672404.jpeg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="purplrbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Recommended
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>7 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 6 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Software Testing Training(AI powered)-Manual&Automation
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.88)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/software-testing-training-in-kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/django-course-thumbnail.jpg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="greenbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Most Placed
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>5 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 6.5 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Python Django-React-Full Stack Web Development Expert
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.67)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/python-training-koch"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="purplrbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Recommended
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>10 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 7 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                PYTHON DATA SCIENCE-ML-AI-&Power BI
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.95)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/python-training-koch"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/spring_M2WFgIG.jpg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="greenbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Most Placed
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>8 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 4 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Java spring Full Stack Development
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.76)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/Java-spring-training-kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/asp.net.jpg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="greenbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Most placed
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>9 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 5 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Asp.net MVC with Angular-Full Stack
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.78)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/asp.net-training-kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/data_analysis_Khz1Nw4.jpg"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="bluebtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              New One
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>4 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 4 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Python Data Analysis With Power BI
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.98)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/python-data-analytics-with-power-bI"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="box col-4">
+          <div class="card" style="width: 23rem">
+            <img
+              src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/flutter.webp"
+              class="card-img-top"
+              alt="..."
+            /><button
+              type="button"
+              class="purplrbtn btn position-absolute rounded-end rounded-start-0 p-1 fw-light mb-5"
+            >
+              Recommended
+            </button>
+            <div class="card-body">
+              <span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-calendar-days mt-4"></i>4 modules </span
+              ><span class="ms-3 text-center fw-light"
+                ><i class="fa-solid fa-clock"></i> 5 months</span
+              >
+              <h5 class="card-title ms-3 mt-3">
+                Best Flutter Training In Kochi(Cochin)&Calicut(Kozhikode)
+              </h5>
+              <div class="forstar ms-3 text-warning">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+                <span class="rate">(4.9)</span>
+              </div>
+              <p class="card-text fw-light mt-2 ms-3">
+                🏆 100% Placement assistance 🏆
+              </p>
+              <a
+                href="https://www.luminartechnolab.com/course-detail/android-training-kochi"
+                class="anchor"
+                >See more..</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
